@@ -552,3 +552,44 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* GOZZIE TECH SCROLL ANIMATIONS */
+
+.reveal-element {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-element.show-element {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* WHATSAPP CONTACT FORM */
+
+.contact-form button {
+    width: 100%;
+    min-height: 50px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* BETTER MOBILE EXPERIENCE */
+
+@media (max-width: 650px) {
+    .contact-item {
+        overflow-wrap: anywhere;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+}
